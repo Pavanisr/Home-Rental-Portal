@@ -1,0 +1,8 @@
+
+* {
+  box-sizing: border-box;
+}
+input::placeholder {
+  color: white !important;
+  opacity: 1; /* ensures visibility in all browsers */
+}
